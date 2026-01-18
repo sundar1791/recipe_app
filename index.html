@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Recipe Finder</h1>
+    <div>
+        <label for="mealType">Meal Type:</label>
+        <select id="mealType">
+            <option value="breakfast">Breakfast</option>
+            <option value="lunch">Lunch</option>
+            <option value="dinner">Dinner</option>  
+        </select>
+    </div>
+    <div>
+        <label for="cuisine">Cuisine:</label>
+        <select id="cuisine">
+            <option value="indian">Indian</option>
+            <option value="italian">Italian</option>
+            <option value="mexican">Mexican</option>
+            <option value="thai">Thai</option>
+            <option value="mediterranean">Mediterranean</option>
+            </select>
+    </div>
+
+    <div>
+        <label for="proteinType">Protein Type:</label>
+        <select id="proteinType">
+            <option value="tofu">Tofu</option>
+            <option value="paneer">Paneer</option>
+            <option value="chicken">Chicken</option>
+            <option value="fish">Fish</option>
+            </select>
+    </div>
+
+    <div>
+        <label for="numIngredients">Number of Ingredients:</label>
+        <select id="numIngredients">
+            <option value="less than 5">Less than 5</option>
+            <option value="less than 10">Less than 10</option>
+            <option value="more than or equal to 10">More than or equal to 10</option>
+        </select>
+    </div>
+    <button id="searchButton">Search Recipe</button>
+    <div id="recipeOutput"></div> 
+    <script src="script.js"></script>
+</body>
+</html>
